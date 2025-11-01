@@ -1,0 +1,2 @@
+2025-09-23 23:18:35,135 - db_helper - INFO - fetch_expenses_for_date called with 2024-09-30
+2025-09-23 23:18:35,786 - db_helper - INFO - fetch_expense_summary called with start: 2024-08-01 end: 2024-08-05
